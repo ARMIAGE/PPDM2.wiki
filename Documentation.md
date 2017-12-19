@@ -1,0 +1,13 @@
+# Fonctions
+## Fonction d'insertion et de traitement de documents 
+### insert_file_rel122
+insert_file_rel122(**chemin_accès_fichier**)
+return **matrice**
+
+_Fonctions qui permet d'insérer le fichier rel122 et qui le traite de manière à sortir une matrice de 3 colonnes(word1, word2, coefficient de similarité). Le coefficient de similarité est rapport entre 0 et 1._
+
+### insert_file_simlex999
+insert_file_simlex999(**chemin_accès_fichier**)
+return **matrice**
+
+_Fonctions qui permet d'insérer le fichier Simlex999 et qui le traite de manière à sortir une matrice de 3 colonnes(word1, word2, coefficient de similarité). Le coefficient de similarité est rapport entre 0 et 1._
