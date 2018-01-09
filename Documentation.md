@@ -35,3 +35,9 @@ f_insert_file_rg(**chemin_accès_fichier**)
 return **matrice**
 
 _Fonction qui permet d'insérer le fichier rg et qui le traite de manière à sortir une matrice de 3 colonnes (word1, word2, coefficient de similarité). Le coefficient de similarité est compris entre 0 et 1._
+
+### insert_file_wordsim
+f_insert_file_wordsim(**chemin_accès_fichier**)
+return **matrice**
+
+_Fonction qui permet d'insérer le fichier wordsim et qui le traite de manière à sortir une matrice de 3 colonnes (word1, word2, coefficient de similarité). Le coefficient de similarité est compris entre 0 et 1._
