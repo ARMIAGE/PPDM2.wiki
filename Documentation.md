@@ -17,3 +17,9 @@ f_insert_file_mturk771(**chemin_accès_fichier**)
 return **matrice**
 
 _Fonctions qui permet d'insérer le fichier MTURK-771 et qui le traite de manière à sortir une matrice de 3 colonnes(word1, word2, coefficient de similarité). Le coefficient de similarité est rapport entre 0 et 1._
+
+### insert_file_mc
+f_insert_file_mc(**chemin_accès_fichier**)
+return **matrice**
+
+_Fonctions qui permet d'insérer le fichier mc et qui le traite de manière à sortir une matrice de 3 colonnes(word1, word2, coefficient de similarité). Le coefficient de similarité est rapport entre 0 et 1._
