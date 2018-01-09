@@ -49,7 +49,7 @@ return **matrice**
 _Fonction qui permet de de retourner par ordre décroissant de similarité la matrice insérée en argument._
 
 extract_liste_de_mots(**matrice**)
-return matrice[:,(0,1)]
+**return matrice[:,(0,1)]**
 
 _Fonction qui permet d'extraire de la matrice initiale ses deux premières colonnes, ce qui correspond aux couples de mots._
 
