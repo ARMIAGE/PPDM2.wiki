@@ -24,7 +24,7 @@ return **matrice**
 
 _Fonction qui permet d'insérer le fichier mc et qui le traite de manière à sortir une matrice de 3 colonnes (word1, word2, coefficient de similarité). Le coefficient de similarité est compris entre 0 et 1._
 
-### insert_file_UMNRS_similarity.py
+### insert_file_UMNRS_similarity
 f_insert_file_UMNRS_similarity(**chemin_accès_fichier**)
 return **matrice**
 
