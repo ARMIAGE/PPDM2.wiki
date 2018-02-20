@@ -46,7 +46,7 @@ _Fonction qui permet d'insérer le fichier wordsim et qui le traite de manière 
 tri_matrice(**matrice**)
 return **matrice**
 
-_Fonction qui permet de de retourner par ordre décroissant de similarité la matrice insérée en argument._
+_Fonction qui permet de retourner par ordre décroissant de similarité la matrice insérée en argument._
 
 extract_liste_de_mots(**matrice**)
 **return matrice[:,(0,1)]**
